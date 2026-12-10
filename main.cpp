@@ -42,16 +42,40 @@ void sort_small() {
     (void)values[0];
 }
 
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
+void mod_cycle() {
+    int acc = 0;
+    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
+    (void)acc;
+}
+
 extern "C" int amber_boulder();
-extern "C" void lunar_kite();
-extern "C" void eager_bridge();
+extern "C" void silver_grove();
+extern "C" void cobalt_crescent();
+extern "C" void lunar_willow();
+extern "C" void sable_lantern();
 
 int main() {
     is_palindrome();
     count_multiples();
     reverse_digits();
     sort_small();
-    lunar_kite();
-    eager_bridge();
+    fibonacci_sum();
+    mod_cycle();
+    silver_grove();
+    cobalt_crescent();
+    lunar_willow();
+    sable_lantern();
     return amber_boulder();
 }
